@@ -28,9 +28,6 @@ def OpenFile():
 
 def run():
     if FILE_PATH == '':
-        # save_prompt = Toplevel()
-        # text = Label(save_prompt, text='Please save your code')
-        # text.pack()
         code.insert('1.0', 'Please Save Your Code')
         return
 
