@@ -17,7 +17,6 @@ def set_file_ext(pth):
 
 
 def OpenFile():
-
     path = askopenfilename(filetypes=[("Python Files", "*.py")])
 
     with open(path, 'r') as file:
@@ -29,9 +28,10 @@ def OpenFile():
 
 def run():
     if FILE_PATH == '':
-        save_prompt = Toplevel()
-        text = Label(save_prompt, text='Please save your code')
-        text.pack()
+        # save_prompt = Toplevel()
+        # text = Label(save_prompt, text='Please save your code')
+        # text.pack()
+        code.insert('1.0', 'Please Save Your Code')
         return
 
     result = subprocess.run(['python', FILE_PATH],
@@ -42,7 +42,6 @@ def run():
 
 
 def SaveAs():
-
     path = asksaveasfilename(filetypes=[('Python Files', '*.py')])
 
     with open(path, 'w') as file:
