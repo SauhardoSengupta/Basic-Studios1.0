@@ -1,1 +1,1 @@
-A simple IDE based on tkinter and python with minima; graphics and basic features
+A simple IDE based on tkinter and python with minimal graphics and basic features
