@@ -93,4 +93,4 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 
 ## Author
 
-Made by **your-name**. Feel free to connect on [LinkedIn](https://linkedin.com/in/your-profile) or open an issue with feedback.
+Made by **Sauhardo Sengupta**. Feel free to connect on [LinkedIn](https://www.linkedin.com/in/sauhardo-sengupta-9969782a6/) or open an issue with feedback.
