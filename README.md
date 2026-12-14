@@ -4,8 +4,6 @@ A lightweight Python code editor with a built-in Run button, built from scratch 
 
 ![Basic Studios screenshot](screenshot.png)
 
-> Replace `screenshot.png` with a real screenshot or GIF of the app. This is the single best way to make your project stand out.
-
 ## Features
 
 - **Open** existing `.py` files
@@ -31,7 +29,7 @@ sudo apt install python3-tk
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/your-repo.git
+   git clone https://github.com/SauhardoSengupta/Basic-Studios1.0
    cd your-repo
    ```
 
